@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "d89235ca6b0757cd",
+  "version": "36a440bf661262d7",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.VltavaPrague_ZH-CN9898139716",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.VltavaPrague_JA-JP5027997170",
-      "publishedAt": "2026-11-27T15:00:00.000Z",
-      "fetchedAt": "2026-11-27T15:03:49.917Z",
-      "title": "歴史をつなぐ橋",
-      "description": "旧市街とヴルタヴァ川、プラハ、チェコ",
-      "copyright": "© Lara_Uhryn/Getty Images",
+      "id": "OHR.SommaroyBridge_JA-JP5698715932",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "fetchedAt": "2026-11-28T15:03:52.661Z",
+      "title": "海を渡る一本の橋",
+      "description": "上空から見たソマロイ橋、トロムソ、ノルウェー",
+      "copyright": "© Roberto Moiola/Sysaworld/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%97%e3%83%a9%e3%83%8f+%e6%a9%8b&form=hpcapt&filters=HpDate:%2220261127_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%82%bd%e3%83%9e%e3%83%ad%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=hpcapt&filters=HpDate:%2220261128_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
