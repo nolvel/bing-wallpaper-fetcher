@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "36a440bf661262d7",
+  "version": "716f09bdf607c276",
   "wallpapers": {
     "zh-CN": {
-      "id": "OHR.VltavaPrague_ZH-CN9898139716",
-      "publishedAt": "2026-11-27T16:00:00.000Z",
-      "fetchedAt": "2026-11-27T16:03:46.315Z",
-      "title": "跨越时光的桥梁",
-      "description": "捷克布拉格老城区与伏尔塔瓦河",
-      "copyright": "© Lara_Uhryn/Getty Images",
+      "id": "OHR.SommaroyBridge_ZH-CN0060105443",
+      "publishedAt": "2026-11-28T16:00:00.000Z",
+      "fetchedAt": "2026-11-28T16:03:49.373Z",
+      "title": "掠过海面",
+      "description": "俯瞰挪威特罗姆瑟的索马若伊大桥",
+      "copyright": "© Roberto Moiola/Sysaworld/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e5%b8%83%e6%8b%89%e6%a0%bc%e7%9a%84%e6%a1%a5%e6%a2%81&form=hpcapt&filters=HpDate:%2220261127_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=hpcapt&filters=HpDate:%2220261128_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "zh-CN"
     },
     "en-US": {
