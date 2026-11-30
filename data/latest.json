@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "79395dcae8142b0a",
+  "version": "c95d9ae2eb760809",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.QuiraingSkye_ZH-CN0793055710",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.QuiraingSkye_JA-JP6082295235",
-      "publishedAt": "2026-11-29T15:00:00.000Z",
-      "fetchedAt": "2026-11-29T15:03:48.130Z",
-      "title": "今も動き続ける大地",
-      "description": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド",
-      "copyright": "© Matt Anderson Photography/Getty Images",
+      "id": "OHR.EmperorAntarctica_JA-JP6380186191",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "fetchedAt": "2026-11-30T15:03:57.832Z",
+      "title": "氷の大地に暮らす皇帝たち",
+      "description": "コウテイペンギン、クイーンモードランド、南極",
+      "copyright": "© Stefan Christmann/Nature Picture Library",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%82%af%e3%82%a4%e3%83%a9%e3%83%b3%e3%82%b0+%e3%82%b9%e3%82%ab%e3%82%a4%e5%b3%b6&form=hpcapt&filters=HpDate:%2220261129_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%82%b3%e3%82%a6%e3%83%86%e3%82%a4%e3%83%9a%e3%83%b3%e3%82%ae%e3%83%b3&form=hpcapt&filters=HpDate:%2220261130_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
