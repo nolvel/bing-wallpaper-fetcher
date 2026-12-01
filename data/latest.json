@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "73cb4bd28a0ec2af",
+  "version": "8a0d1d1f9fd29edf",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.EmperorAntarctica_ZH-CN2597241765",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.EmperorAntarctica_JA-JP6380186191",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "fetchedAt": "2026-11-30T15:03:57.832Z",
-      "title": "氷の大地に暮らす皇帝たち",
-      "description": "コウテイペンギン、クイーンモードランド、南極",
-      "copyright": "© Stefan Christmann/Nature Picture Library",
+      "id": "OHR.ValettaSunrise_JA-JP6687467601",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "fetchedAt": "2026-12-01T15:03:48.030Z",
+      "title": "朝日に染まるバレッタ",
+      "description": "歴史ある街バレッタ、マルタ",
+      "copyright": "© RudyBalasko/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%82%b3%e3%82%a6%e3%83%86%e3%82%a4%e3%83%9a%e3%83%b3%e3%82%ae%e3%83%b3&form=hpcapt&filters=HpDate:%2220261130_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%90%e3%83%ac%e3%83%83%e3%82%bf+%e3%83%9e%e3%83%ab%e3%82%bf&form=hpcapt&filters=HpDate:%2220261201_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
