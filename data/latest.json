@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "94fb96d69f5ba656",
+  "version": "6fbf6bf06a27a55f",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.ValettaSunrise_ZH-CN2806828520",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.ValettaSunrise_JA-JP6687467601",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "fetchedAt": "2026-12-01T15:03:48.030Z",
-      "title": "朝日に染まるバレッタ",
-      "description": "歴史ある街バレッタ、マルタ",
-      "copyright": "© RudyBalasko/Getty Images",
+      "id": "OHR.FicasBenghalensis_JA-JP7585568374",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "fetchedAt": "2026-12-02T15:03:48.900Z",
+      "title": "歴史に根を張る木",
+      "description": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド",
+      "copyright": "© Vincent Grafhorst/Minden Pictures",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%90%e3%83%ac%e3%83%83%e3%82%bf+%e3%83%9e%e3%83%ab%e3%82%bf&form=hpcapt&filters=HpDate:%2220261201_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate:%2220261202_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
