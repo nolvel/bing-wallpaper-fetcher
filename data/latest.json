@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "55f2fea3621f44d2",
+  "version": "70b8449ab6d327ca",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.FicasBenghalensis_ZH-CN3012138144",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.ValettaSunrise_EN-US6993641480",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "fetchedAt": "2026-12-02T08:03:59.300Z",
-      "title": "Dawn over Valletta",
-      "description": "The historic city of Valletta, Malta",
-      "copyright": "© RudyBalasko/Getty Images",
+      "id": "OHR.FicasBenghalensis_EN-US7128870149",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "fetchedAt": "2026-12-03T08:03:56.605Z",
+      "title": "Rooted in history",
+      "description": "Indian banyan tree on arch ruin, Ranthambore National Park, India",
+      "copyright": "© Vincent Grafhorst/Minden Pictures",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate:%2220261202_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate:%2220261203_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
