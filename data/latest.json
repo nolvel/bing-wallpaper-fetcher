@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "e2c4f2e3815d2ea6",
+  "version": "3108a33730d77a3d",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.CheetahLove_ZH-CN3674247757",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.FicasBenghalensis_EN-US7128870149",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "fetchedAt": "2026-12-03T08:03:56.605Z",
-      "title": "Rooted in history",
-      "description": "Indian banyan tree on arch ruin, Ranthambore National Park, India",
-      "copyright": "© Vincent Grafhorst/Minden Pictures",
+      "id": "OHR.CheetahLove_EN-US7276134357",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "fetchedAt": "2026-12-04T08:03:46.984Z",
+      "title": "A lasting spot in the wild",
+      "description": "Cheetah female and cub, Samburu, Kenya",
+      "copyright": "© Andy Rouse/Nature Picture Library",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate:%2220261203_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate:%2220261204_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
