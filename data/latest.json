@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "aa08d679548db234",
+  "version": "055c7fa465898d2a",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.BlueDanube_ZH-CN4053999132",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.BlueDanube_JA-JP8580928336",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "fetchedAt": "2026-12-05T15:03:46.012Z",
-      "title": "おとぎ話のような絶景",
-      "description": "ドナウ川を見下ろす漁夫の砦、ブダペスト、ハンガリー",
-      "copyright": "© ZoltanGabor/Getty Images",
+      "id": "OHR.BNPsunrise_JA-JP1250916799",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "fetchedAt": "2026-12-06T15:03:47.563Z",
+      "title": "バンフが誇る絶景",
+      "description": "モレーン湖、バンフ国立公園、カナダ",
+      "copyright": "© sara_winter/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e6%bc%81%e5%a4%ab%e3%81%ae%e7%a0%a6&form=hpcapt&filters=HpDate:%2220261205_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%a2%e3%83%ac%e3%83%bc%e3%83%b3%e6%b9%96+%e3%83%90%e3%83%b3%e3%83%95%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate:%2220261206_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
