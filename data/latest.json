@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "f0514afe326fecfd",
+  "version": "18bb60f845b959ab",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.DaxueY26_ZH-CN4028726564",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.BlueDanube_EN-US7561156212",
-      "publishedAt": "2026-12-06T08:00:00.000Z",
-      "fetchedAt": "2026-12-06T08:03:47.376Z",
-      "title": "Storybook panorama",
-      "description": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary",
-      "copyright": "© ZoltanGabor/Getty Images",
+      "id": "OHR.PearlHarborFlag_EN-US7679981157",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "fetchedAt": "2026-12-07T08:03:50.063Z",
+      "title": "A day of infamy",
+      "description": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii",
+      "copyright": "© Michael Warwick/Shutterstock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate:%2220261206_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate:%2220261207_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
