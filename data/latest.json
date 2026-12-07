@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "18bb60f845b959ab",
+  "version": "c3b7e92912cac418",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.DaxueY26_ZH-CN4028726564",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.BNPsunrise_JA-JP1250916799",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "fetchedAt": "2026-12-06T15:03:47.563Z",
-      "title": "バンフが誇る絶景",
-      "description": "モレーン湖、バンフ国立公園、カナダ",
-      "copyright": "© sara_winter/Getty Images",
+      "id": "OHR.LaplandTree_JA-JP1536765917",
+      "publishedAt": "2026-12-07T15:00:00.000Z",
+      "fetchedAt": "2026-12-07T15:03:51.098Z",
+      "title": "夜空に舞うオーロラ",
+      "description": "オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド",
+      "copyright": "© Roberto Moiola/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%a2%e3%83%ac%e3%83%bc%e3%83%b3%e6%b9%96+%e3%83%90%e3%83%b3%e3%83%95%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate:%2220261206_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=hpcapt&filters=HpDate:%2220261207_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
