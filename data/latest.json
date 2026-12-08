@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "694bdd891221ce46",
+  "version": "bb739af2670a1c1b",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.LaplandTree_ZH-CN4766952241",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.LaplandTree_JA-JP1536765917",
-      "publishedAt": "2026-12-07T15:00:00.000Z",
-      "fetchedAt": "2026-12-07T15:03:51.098Z",
-      "title": "夜空に舞うオーロラ",
-      "description": "オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド",
-      "copyright": "© Roberto Moiola/Getty Images",
+      "id": "OHR.TempleApollo_JA-JP1825412571",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "fetchedAt": "2026-12-08T15:03:47.431Z",
+      "title": "黄金色に輝く古代遺跡",
+      "description": "アポロン神殿、シデ、アンタルヤ、トルコ",
+      "copyright": "© ozgurdonmaz/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%ac%e3%83%b4%e3%82%a3+%e3%83%a9%e3%83%83%e3%83%97%e3%83%a9%e3%83%b3%e3%83%89+%e3%82%aa%e3%83%bc%e3%83%ad%e3%83%a9&form=hpcapt&filters=HpDate:%2220261207_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%82%b7%e3%83%87+%e3%82%a2%e3%83%9d%e3%83%ad%e3%83%b3%e7%a5%9e%e6%ae%bf&form=hpcapt&filters=HpDate:%2220261208_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
