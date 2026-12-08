@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "18931d04fc18f53d",
+  "version": "694bdd891221ce46",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.LaplandTree_ZH-CN4766952241",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.PearlHarborFlag_EN-US7679981157",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "fetchedAt": "2026-12-07T08:03:50.063Z",
-      "title": "A day of infamy",
-      "description": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii",
-      "copyright": "© Michael Warwick/Shutterstock",
+      "id": "OHR.LaplandTree_EN-US7910101091",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "fetchedAt": "2026-12-08T08:03:46.761Z",
+      "title": "Dance of the Northern Lights",
+      "description": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland",
+      "copyright": "© Roberto Moiola/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Pearl+Harbor+Day&form=hpcapt&filters=HpDate:%2220261207_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate:%2220261208_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
