@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "eda8e22ad45f6614",
+  "version": "4aaf5262e590c7d0",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.TempleApollo_ZH-CN4760088491",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.LaplandTree_EN-US7910101091",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "fetchedAt": "2026-12-08T08:03:46.761Z",
-      "title": "Dance of the Northern Lights",
-      "description": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland",
-      "copyright": "© Roberto Moiola/Getty Images",
+      "id": "OHR.TempleApollo_EN-US8056177686",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "fetchedAt": "2026-12-09T08:03:53.818Z",
+      "title": "The golden glow of history",
+      "description": "Temple of Apollo in Side, Antalya, Türkiye",
+      "copyright": "© ozgurdonmaz/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Lapland+Finland&form=hpcapt&filters=HpDate:%2220261208_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate:%2220261209_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
