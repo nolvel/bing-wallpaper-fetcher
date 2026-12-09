@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "3e25f5f082034916",
+  "version": "15c927d40a8114b4",
   "wallpapers": {
     "zh-CN": {
-      "id": "OHR.TempleApollo_ZH-CN4760088491",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "fetchedAt": "2026-12-08T16:03:47.951Z",
-      "title": "历史的金色光芒",
-      "description": "阿波罗神庙，锡德古城，安塔利亚，土耳其",
-      "copyright": "© ozgurdonmaz/Getty Images",
+      "id": "OHR.CheshireDeer_ZH-CN4262413621",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "fetchedAt": "2026-12-09T16:03:48.197Z",
+      "title": "荒野的呼吸",
+      "description": "黎明时分的黇鹿，柴郡，英格兰",
+      "copyright": "© Ben Hall/Nature Picture Library",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e9%98%bf%e6%b3%a2%e7%bd%97%e7%a5%9e%e5%ba%99+%e5%ae%89%e5%a1%94%e5%88%a9%e4%ba%9a&form=hpcapt&filters=HpDate:%2220261208_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e9%bb%87%e9%b9%bf&form=hpcapt&filters=HpDate:%2220261209_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "zh-CN"
     },
     "en-US": {
