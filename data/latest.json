@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "4c72fdf179409c80",
+  "version": "899f31a656de396c",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.CheshireDeer_ZH-CN4262413621",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.TempleApollo_EN-US8056177686",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "fetchedAt": "2026-12-09T08:03:53.818Z",
-      "title": "The golden glow of history",
-      "description": "Temple of Apollo in Side, Antalya, Türkiye",
-      "copyright": "© ozgurdonmaz/Getty Images",
+      "id": "OHR.CheshireDeer_EN-US3821670690",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "fetchedAt": "2026-12-10T08:04:01.112Z",
+      "title": "Breath of the wild",
+      "description": "Fallow deer at dawn, Cheshire, England",
+      "copyright": "© Ben Hall/Nature Picture Library",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate:%2220261209_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate:%2220261210_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
