@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "230fa8e091f4b3c0",
+  "version": "fcaa5a7cd45b7afd",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.ChoptaTrek_ZH-CN8677683769",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.ChoptaTrek_JA-JP4158556928",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "fetchedAt": "2026-12-10T15:03:57.527Z",
-      "title": "大自然の巨人たち",
-      "description": "チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド",
-      "copyright": "© anand purohit/Getty Images",
+      "id": "OHR.PoinsettiaSparkle_JA-JP4741328257",
+      "publishedAt": "2026-12-11T15:00:00.000Z",
+      "fetchedAt": "2026-12-11T15:03:49.097Z",
+      "title": "クリスマスの人気者",
+      "description": "ポインセチア",
+      "copyright": "© egiadone/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e5%b1%b1%e5%b2%b3%e3%83%87%e3%83%bc&form=hpcapt&filters=HpDate:%2220261210_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%9d%e3%82%a4%e3%83%b3%e3%82%bb%e3%83%81%e3%82%a2&form=hpcapt&filters=HpDate:%2220261211_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
