@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "af0294be9be32e51",
+  "version": "83b2b05829bf45b6",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.PoinsettiaSparkle_ZH-CN6550906902",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.PoinsettiaSparkle_JA-JP4741328257",
-      "publishedAt": "2026-12-11T15:00:00.000Z",
-      "fetchedAt": "2026-12-11T15:03:49.097Z",
-      "title": "クリスマスの人気者",
-      "description": "ポインセチア",
-      "copyright": "© egiadone/Getty Images",
+      "id": "OHR.FourGait_JA-JP4928603182",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "fetchedAt": "2026-12-12T15:03:53.911Z",
+      "title": "小さくてもたくましい",
+      "description": "夕暮れのアイスランドホース",
+      "copyright": "© Jude Limage/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%9d%e3%82%a4%e3%83%b3%e3%82%bb%e3%83%81%e3%82%a2&form=hpcapt&filters=HpDate:%2220261211_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%82%a2%e3%82%a4%e3%82%b9%e3%83%a9%e3%83%b3%e3%83%89%e3%83%9b%e3%83%bc%e3%82%b9&form=hpcapt&filters=HpDate:%2220261212_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
