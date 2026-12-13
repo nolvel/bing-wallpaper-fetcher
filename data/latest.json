@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "c736b8960297dace",
+  "version": "096c00b31fffae07",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.FourGait_ZH-CN9285391293",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.FourGait_JA-JP4928603182",
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "fetchedAt": "2026-12-12T15:03:53.911Z",
-      "title": "小さくてもたくましい",
-      "description": "夕暮れのアイスランドホース",
-      "copyright": "© Jude Limage/Getty Images",
+      "id": "OHR.CarduelisFlammea_JA-JP5126709913",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "fetchedAt": "2026-12-13T15:03:47.453Z",
+      "title": "冬の野鳥を探して",
+      "description": "吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク",
+      "copyright": "© Marie Read/Minden Pictures",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%82%a2%e3%82%a4%e3%82%b9%e3%83%a9%e3%83%b3%e3%83%89%e3%83%9b%e3%83%bc%e3%82%b9&form=hpcapt&filters=HpDate:%2220261212_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%99%e3%83%8b%e3%83%92%e3%83%af&form=hpcapt&filters=HpDate:%2220261213_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
