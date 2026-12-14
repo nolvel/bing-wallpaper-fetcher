@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "90397d08b4c857f2",
+  "version": "41b47e7655a314c6",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.CarduelisFlammea_ZH-CN6704504459",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.FourGait_EN-US3037551528",
-      "publishedAt": "2026-12-13T08:00:00.000Z",
-      "fetchedAt": "2026-12-13T08:03:52.332Z",
-      "title": "Small but sturdy",
-      "description": "Icelandic horses at sunset",
-      "copyright": "© Jude Limage/Getty Images",
+      "id": "OHR.CarduelisFlammea_EN-US3173535785",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "fetchedAt": "2026-12-14T08:03:46.569Z",
+      "title": "Birdwatchers assemble!",
+      "description": "Common redpoll perched in alder during a snowstorm in New York",
+      "copyright": "© Marie Read/Minden Pictures",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Icelandic+horses&form=hpcapt&filters=HpDate:%2220261213_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate:%2220261214_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
