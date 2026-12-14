@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "41b47e7655a314c6",
+  "version": "7a537587df44ce71",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.CarduelisFlammea_ZH-CN6704504459",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.CarduelisFlammea_JA-JP5126709913",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "fetchedAt": "2026-12-13T15:03:47.453Z",
-      "title": "冬の野鳥を探して",
-      "description": "吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク",
-      "copyright": "© Marie Read/Minden Pictures",
+      "id": "OHR.BlackForest_JA-JP5336373925",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "fetchedAt": "2026-12-14T15:03:47.305Z",
+      "title": "光に包まれる黒い森",
+      "description": "ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ",
+      "copyright": "© Arnulf Hettrich/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%99%e3%83%8b%e3%83%92%e3%83%af&form=hpcapt&filters=HpDate:%2220261213_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%a9%e3%83%b4%e3%82%a7%e3%83%b3%e3%83%8a%e6%b8%93%e8%b0%b7+%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%83%e3%83%88&form=hpcapt&filters=HpDate:%2220261214_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
