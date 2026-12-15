@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "d3a1229a4546d900",
+  "version": "d07b405b349ebf49",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.BlackForest_ZH-CN0985743298",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.CarduelisFlammea_EN-US3173535785",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "fetchedAt": "2026-12-14T08:03:46.569Z",
-      "title": "Birdwatchers assemble!",
-      "description": "Common redpoll perched in alder during a snowstorm in New York",
-      "copyright": "© Marie Read/Minden Pictures",
+      "id": "OHR.BlackForest_EN-US3776423690",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "fetchedAt": "2026-12-15T08:03:46.080Z",
+      "title": "Aglow in the Black Forest",
+      "description": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
+      "copyright": "© Arnulf Hettrich/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate:%2220261214_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate:%2220261215_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
