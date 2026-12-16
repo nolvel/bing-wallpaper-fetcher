@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "6be87faef1875f01",
+  "version": "0d523072d486359d",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.Pokljuka_ZH-CN4637610167",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.Pokljuka_JA-JP0642522909",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "fetchedAt": "2026-12-15T15:03:50.271Z",
-      "title": "雪山を染める朝の光",
-      "description": "朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア",
-      "copyright": "© 24K-Production/Alamy",
+      "id": "OHR.TadamiLineTrain_JA-JP0991078819",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "fetchedAt": "2026-12-16T15:03:50.182Z",
+      "title": "絶景を楽しむ列車の旅",
+      "description": "第一只見川橋梁、福島県、日本",
+      "copyright": "© iStock/Getty Images Plus",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%9d%e3%82%af%e3%83%aa%e3%83%a5%e3%82%ab&form=hpcapt&filters=HpDate:%2220261215_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e5%8f%aa%e8%a6%8b%e7%b7%9a+%e6%97%a5%e6%9c%ac&form=hpcapt&filters=HpDate:%2220261216_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
