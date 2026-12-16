@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "ab803e9fdd32d41b",
+  "version": "6be87faef1875f01",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.Pokljuka_ZH-CN4637610167",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.BlackForest_EN-US3776423690",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "fetchedAt": "2026-12-15T08:03:46.080Z",
-      "title": "Aglow in the Black Forest",
-      "description": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
-      "copyright": "© Arnulf Hettrich/Getty Images",
+      "id": "OHR.Pokljuka_EN-US7749486814",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "fetchedAt": "2026-12-16T08:03:48.345Z",
+      "title": "Snow and alpenglow",
+      "description": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
+      "copyright": "© 24K-Production/Alamy",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate:%2220261215_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate:%2220261216_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
