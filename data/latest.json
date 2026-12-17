@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "44714b62728546f6",
+  "version": "b60cf4214a8364ee",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.TadamiLineTrain_ZH-CN5194778899",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.Pokljuka_EN-US7749486814",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "fetchedAt": "2026-12-16T08:03:48.345Z",
-      "title": "Snow and alpenglow",
-      "description": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
-      "copyright": "© 24K-Production/Alamy",
+      "id": "OHR.TadamiLineTrain_EN-US7961115982",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "fetchedAt": "2026-12-17T08:03:57.242Z",
+      "title": "Taking the scenic route",
+      "description": "First Tadami River Bridge, Fukushima Prefecture, Japan",
+      "copyright": "© iStock/Getty Images Plus",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate:%2220261216_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate:%2220261217_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
