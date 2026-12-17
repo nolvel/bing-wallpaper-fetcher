@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "b60cf4214a8364ee",
+  "version": "2e56ccb06001a44d",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.TadamiLineTrain_ZH-CN5194778899",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.TadamiLineTrain_JA-JP0991078819",
-      "publishedAt": "2026-12-16T15:00:00.000Z",
-      "fetchedAt": "2026-12-16T15:03:50.182Z",
-      "title": "絶景を楽しむ列車の旅",
-      "description": "第一只見川橋梁、福島県、日本",
-      "copyright": "© iStock/Getty Images Plus",
+      "id": "OHR.PortoVenere_JA-JP6027701917",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "fetchedAt": "2026-12-17T15:03:48.021Z",
+      "title": "詩人を魅了した港町",
+      "description": "ポルトヴェーネレ、ラ・スペツィア、イタリア",
+      "copyright": "© Sean Pavone/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e5%8f%aa%e8%a6%8b%e7%b7%9a+%e6%97%a5%e6%9c%ac&form=hpcapt&filters=HpDate:%2220261216_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%9d%e3%83%ab%e3%83%88%e3%83%b4%e3%82%a7%e3%83%bc%e3%83%8d%e3%83%ac+%e3%83%a9%e3%83%bb%e3%82%b9%e3%83%9a%e3%83%84%e3%82%a3%e3%82%a2+%e3%82%a4%e3%82%bf%e3%83%aa%e3%82%a2&form=hpcapt&filters=HpDate:%2220261217_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
