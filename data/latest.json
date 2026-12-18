@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "945b2e04e90c6512",
+  "version": "ecbbcee6f2ffb749",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.PortoVenere_ZH-CN2256584154",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.PortoVenere_JA-JP6027701917",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "fetchedAt": "2026-12-17T15:03:48.021Z",
-      "title": "詩人を魅了した港町",
-      "description": "ポルトヴェーネレ、ラ・スペツィア、イタリア",
-      "copyright": "© Sean Pavone/Getty Images",
+      "id": "OHR.Ailuropoda_JA-JP6204234754",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "fetchedAt": "2026-12-18T15:03:52.394Z",
+      "title": "白と黒の冬景色",
+      "description": "木に登る2頭のパンダ、四川省、中国",
+      "copyright": "© Juan Carlos Munoz/Minden",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%9d%e3%83%ab%e3%83%88%e3%83%b4%e3%82%a7%e3%83%bc%e3%83%8d%e3%83%ac+%e3%83%a9%e3%83%bb%e3%82%b9%e3%83%9a%e3%83%84%e3%82%a3%e3%82%a2+%e3%82%a4%e3%82%bf%e3%83%aa%e3%82%a2&form=hpcapt&filters=HpDate:%2220261217_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%91%e3%83%b3%e3%83%80&form=hpcapt&filters=HpDate:%2220261218_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
