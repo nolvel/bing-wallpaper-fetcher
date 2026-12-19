@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "045a359c518e39dc",
+  "version": "9099ee78c1fbf254",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.Ailuropoda_ZH-CN5419382955",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.Ailuropoda_JA-JP6204234754",
-      "publishedAt": "2026-12-18T15:00:00.000Z",
-      "fetchedAt": "2026-12-18T15:03:52.394Z",
-      "title": "白と黒の冬景色",
-      "description": "木に登る2頭のパンダ、四川省、中国",
-      "copyright": "© Juan Carlos Munoz/Minden",
+      "id": "OHR.Hamnoy_JA-JP6367932792",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "fetchedAt": "2026-12-19T15:03:50.908Z",
+      "title": "極夜を彩る温かな光",
+      "description": "ノルウェーのハムノイ上空に広がるオーロラ",
+      "copyright": "© Piotr Krzeslak/Shutterstock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%91%e3%83%b3%e3%83%80&form=hpcapt&filters=HpDate:%2220261218_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%8f%e3%83%a0%e3%83%8e%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=hpcapt&filters=HpDate:%2220261219_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
