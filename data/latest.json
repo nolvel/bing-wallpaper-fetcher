@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "5c17d2ff78b2d4b1",
+  "version": "045a359c518e39dc",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.Ailuropoda_ZH-CN5419382955",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.PortoVenere_EN-US4168711770",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "fetchedAt": "2026-12-18T08:03:52.117Z",
-      "title": "The glow of inspiration",
-      "description": "Porto Venere, La Spezia, Italy",
-      "copyright": "© Sean Pavone/Getty Images",
+      "id": "OHR.Ailuropoda_EN-US5507875214",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "fetchedAt": "2026-12-19T08:03:53.550Z",
+      "title": "A black and white winter",
+      "description": "Two giant pandas climbing a tree, Sichuan, China",
+      "copyright": "© Juan Carlos Munoz/Minden",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate:%2220261218_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate:%2220261219_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
