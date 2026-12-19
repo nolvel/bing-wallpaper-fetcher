@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "9099ee78c1fbf254",
+  "version": "45f4d6760290c1b4",
   "wallpapers": {
     "zh-CN": {
-      "id": "OHR.Ailuropoda_ZH-CN5419382955",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "fetchedAt": "2026-12-18T16:03:52.181Z",
-      "title": "黑白相映的冬天",
-      "description": "两只正在爬树的大熊猫，四川省，中国",
-      "copyright": "© Juan Carlos Munoz/Minden",
+      "id": "OHR.Hamnoy_ZH-CN5658619076",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "fetchedAt": "2026-12-19T16:03:52.792Z",
+      "title": "温暖极夜",
+      "description": "哈姆诺伊上空的北极光，挪威",
+      "copyright": "© Piotr Krzeslak/Shutterstock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e5%a4%a7%e7%86%8a%e7%8c%ab&form=hpcapt&filters=HpDate:%2220261218_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e6%8c%aa%e5%a8%81%e5%93%88%e5%a7%86%e8%af%ba%e4%bc%8a&form=hpcapt&filters=HpDate:%2220261219_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "zh-CN"
     },
     "en-US": {
