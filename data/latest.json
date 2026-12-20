@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "cc48195baa2106bf",
+  "version": "6efab22853ef4934",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.Hamnoy_ZH-CN5658619076",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.Hamnoy_JA-JP6367932792",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "fetchedAt": "2026-12-19T15:03:50.908Z",
-      "title": "極夜を彩る温かな光",
-      "description": "ノルウェーのハムノイ上空に広がるオーロラ",
-      "copyright": "© Piotr Krzeslak/Shutterstock",
+      "id": "OHR.KunmingSolstice_JA-JP6531087765",
+      "publishedAt": "2026-12-20T15:00:00.000Z",
+      "fetchedAt": "2026-12-20T15:04:02.204Z",
+      "title": "冬至の夕日に輝く橋",
+      "description": "北京の頤和園にある昆明湖に架かる十七孔橋、中国",
+      "copyright": "© bingdian/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%8f%e3%83%a0%e3%83%8e%e3%82%a4+%e3%83%8e%e3%83%ab%e3%82%a6%e3%82%a7%e3%83%bc&form=hpcapt&filters=HpDate:%2220261219_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&filters=HpDate:%2220261220_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
