@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "61e4ed34df5170d7",
+  "version": "cc48195baa2106bf",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.Hamnoy_ZH-CN5658619076",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.Ailuropoda_EN-US5507875214",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "fetchedAt": "2026-12-19T08:03:53.550Z",
-      "title": "A black and white winter",
-      "description": "Two giant pandas climbing a tree, Sichuan, China",
-      "copyright": "© Juan Carlos Munoz/Minden",
+      "id": "OHR.Hamnoy_EN-US3177203529",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "fetchedAt": "2026-12-20T08:03:49.825Z",
+      "title": "Warming up the polar night",
+      "description": "Aurora borealis over Hamnøy in Norway",
+      "copyright": "© Piotr Krzeslak/Shutterstock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate:%2220261219_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate:%2220261220_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
