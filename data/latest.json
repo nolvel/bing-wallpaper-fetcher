@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1c417f8b836862dd",
+  "version": "b9c2ae60da5bfdf7",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.BNPsunrise_ZH-CN2905271043",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.Hamnoy_EN-US3177203529",
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "fetchedAt": "2026-12-20T08:03:49.825Z",
-      "title": "Warming up the polar night",
-      "description": "Aurora borealis over Hamnøy in Norway",
-      "copyright": "© Piotr Krzeslak/Shutterstock",
+      "id": "OHR.KunmingSolstice_EN-US5747347508",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "fetchedAt": "2026-12-21T08:03:51.436Z",
+      "title": "Golden light on the longest night",
+      "description": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
+      "copyright": "© bingdian/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate:%2220261220_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate:%2220261221_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
