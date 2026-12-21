@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "b9c2ae60da5bfdf7",
+  "version": "6d8c3dc611547993",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.BNPsunrise_ZH-CN2905271043",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.KunmingSolstice_JA-JP6531087765",
-      "publishedAt": "2026-12-20T15:00:00.000Z",
-      "fetchedAt": "2026-12-20T15:04:02.204Z",
-      "title": "冬至の夕日に輝く橋",
-      "description": "北京の頤和園にある昆明湖に架かる十七孔橋、中国",
-      "copyright": "© bingdian/Getty Images",
+      "id": "OHR.HolidayNeddick_JA-JP6725330333",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "fetchedAt": "2026-12-21T15:03:49.289Z",
+      "title": "灯台を彩るクリスマスの光",
+      "description": ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ",
+      "copyright": "© DenisTangneyJr/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&filters=HpDate:%2220261220_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%8a%e3%83%96%e3%83%ab%e7%81%af%e5%8f%b0+%e3%83%a1%e3%82%a4%e3%83%b3%e5%b7%9e&form=hpcapt&filters=HpDate:%2220261221_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
