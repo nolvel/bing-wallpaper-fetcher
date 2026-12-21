@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "version": "6d8c3dc611547993",
+  "version": "4cf48f485dae3367",
   "wallpapers": {
     "zh-CN": {
-      "id": "OHR.BNPsunrise_ZH-CN2905271043",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "fetchedAt": "2026-12-20T16:03:49.037Z",
-      "title": "班夫的美景",
-      "description": "梦莲湖，班夫国家公园，加拿大",
-      "copyright": "© sara_winter/Getty Images",
+      "id": "OHR.KunmingSolstice_ZH-CN2654615633",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "fetchedAt": "2026-12-21T16:03:57.595Z",
+      "title": "最长之夜的金色光芒",
+      "description": "七孔桥，昆明湖，颐和园，北京，中国",
+      "copyright": "© bingdian/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e6%a2%a6%e8%8e%b2%e6%b9%96+%e7%8f%ad%e5%a4%ab%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&filters=HpDate:%2220261220_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e5%86%ac%e8%87%b3&form=hpcapt&filters=HpDate:%2220261221_1600%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "zh-CN"
     },
     "en-US": {
