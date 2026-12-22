@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "f0d4db8a0539f830",
+  "version": "be8b3c6c8e9b297f",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.KunmingSolstice_ZH-CN2654615633",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.KunmingSolstice_EN-US5747347508",
-      "publishedAt": "2026-12-21T08:00:00.000Z",
-      "fetchedAt": "2026-12-21T08:03:51.436Z",
-      "title": "Golden light on the longest night",
-      "description": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
-      "copyright": "© bingdian/Getty Images",
+      "id": "OHR.HolidayNeddick_EN-US2663088849",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "fetchedAt": "2026-12-22T08:03:51.825Z",
+      "title": "A nub of holiday magic",
+      "description": "Holiday lights on Cape Neddick Light in York, Maine",
+      "copyright": "© DenisTangneyJr/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=winter+solstice&form=hpcapt&filters=HpDate:%2220261221_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate:%2220261222_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
