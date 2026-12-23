@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "bc939ca8fbf4e930",
+  "version": "ad6f718fb0240859",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.EdinburghHoliday_ZH-CN6209444620",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.HolidayNeddick_EN-US2663088849",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "fetchedAt": "2026-12-22T08:03:51.825Z",
-      "title": "A nub of holiday magic",
-      "description": "Holiday lights on Cape Neddick Light in York, Maine",
-      "copyright": "© DenisTangneyJr/Getty Images",
+      "id": "OHR.EdinburghHoliday_EN-US6050853867",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "fetchedAt": "2026-12-23T08:03:52.068Z",
+      "title": "Wrapped in lights",
+      "description": "The Dome restaurant in Edinburgh, Scotland",
+      "copyright": "© Chris Mitchell Photography/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate:%2220261222_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate:%2220261223_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
