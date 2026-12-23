@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "ad6f718fb0240859",
+  "version": "dc51ba0fc2dd30ac",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.EdinburghHoliday_ZH-CN6209444620",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.EdinburghHoliday_JA-JP6913335352",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "fetchedAt": "2026-12-22T15:03:53.967Z",
-      "title": "光に包まれた歴史的建物",
-      "description": "エディンバラのレストラン「ザ・ドーム」、スコットランド",
-      "copyright": "© Chris Mitchell Photography/Getty Images",
+      "id": "OHR.SantaStockings_JA-JP7101901944",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "fetchedAt": "2026-12-23T15:03:52.776Z",
+      "title": "クリスマスを待つ夜",
+      "description": "ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア",
+      "copyright": "© George Pachantouris/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%82%b6%e3%83%bb%e3%83%89%e3%83%bc%e3%83%a0+%e3%82%a8%e3%83%87%e3%82%a3%e3%83%b3%e3%83%90%e3%83%a9+%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9&form=hpcapt&filters=HpDate:%2220261222_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%a4%e3%83%96&form=hpcapt&filters=HpDate:%2220261223_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
