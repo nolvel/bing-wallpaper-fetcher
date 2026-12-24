@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "53442302d02ae6e4",
+  "version": "66dc1a1ca56f0a4c",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.SantaStockings_ZH-CN9883648008",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.SantaStockings_JA-JP7101901944",
-      "publishedAt": "2026-12-23T15:00:00.000Z",
-      "fetchedAt": "2026-12-23T15:03:52.776Z",
-      "title": "クリスマスを待つ夜",
-      "description": "ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア",
-      "copyright": "© George Pachantouris/Getty Images",
+      "id": "OHR.LittleReindeer_JA-JP1667260639",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "fetchedAt": "2026-12-24T15:03:49.463Z",
+      "title": "メリークリスマス！",
+      "description": "冬のトナカイ、ラップランド地方、フィンランド",
+      "copyright": "© Oliver Borchert/Shutterstock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%a4%e3%83%96&form=hpcapt&filters=HpDate:%2220261223_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9&form=hpcapt&filters=HpDate:%2220261224_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
