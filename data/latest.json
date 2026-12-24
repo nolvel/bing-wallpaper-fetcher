@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "9f734ddd3981c838",
+  "version": "53442302d02ae6e4",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.SantaStockings_ZH-CN9883648008",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.EdinburghHoliday_EN-US6050853867",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "fetchedAt": "2026-12-23T08:03:52.068Z",
-      "title": "Wrapped in lights",
-      "description": "The Dome restaurant in Edinburgh, Scotland",
-      "copyright": "© Chris Mitchell Photography/Getty Images",
+      "id": "OHR.SantaStockings_EN-US6378140542",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "fetchedAt": "2026-12-24T08:03:51.748Z",
+      "title": "'Twas the night before Christmas",
+      "description": "Snow globes at a Christmas market in Salzburg, Austria",
+      "copyright": "© George Pachantouris/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=the+dome+edinburgh+christmas&form=hpcapt&filters=HpDate:%2220261223_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Christmas+Eve&form=hpcapt&filters=HpDate:%2220261224_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
