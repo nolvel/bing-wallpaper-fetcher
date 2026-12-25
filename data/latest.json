@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "acf9f4a2d7c2362b",
+  "version": "665b00d82588dfb4",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.LittleReindeer_ZH-CN2132257653",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.LittleReindeer_JA-JP1667260639",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "fetchedAt": "2026-12-24T15:03:49.463Z",
-      "title": "メリークリスマス！",
-      "description": "冬のトナカイ、ラップランド地方、フィンランド",
-      "copyright": "© Oliver Borchert/Shutterstock",
+      "id": "OHR.DerbyshireSnow_JA-JP2281790754",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "fetchedAt": "2026-12-25T15:03:50.684Z",
+      "title": "冬の澄んだ空気を感じて",
+      "description": "ピーク・ディストリクト国立公園、ダービーシャー州、イングランド",
+      "copyright": "© Pete Rowbottom/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9&form=hpcapt&filters=HpDate:%2220261224_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%94%e3%83%bc%e3%82%af%e3%83%bb%e3%83%87%e3%82%a3%e3%82%b9%e3%83%88%e3%83%aa%e3%82%af%e3%83%88%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate:%2220261225_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
