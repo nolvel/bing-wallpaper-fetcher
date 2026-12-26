@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "bd413ce5625572b0",
+  "version": "5acbbd05797b4bfd",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.DerbyshireSnow_ZH-CN5725497492",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.LittleReindeer_EN-US1060802126",
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "fetchedAt": "2026-12-25T08:03:49.076Z",
-      "title": "Happy holidays!",
-      "description": "Reindeer in winter, Lapland, Finland",
-      "copyright": "© Oliver Borchert/Shutterstock",
+      "id": "OHR.DerbyshireSnow_EN-US7703222038",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "fetchedAt": "2026-12-26T08:03:54.723Z",
+      "title": "A breath of fresh air",
+      "description": "Peak District National Park, Derbyshire, England",
+      "copyright": "© Pete Rowbottom/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Christmas+Day&form=hpcapt&filters=HpDate:%2220261225_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate:%2220261226_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
