@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "03fd605712cdf697",
+  "version": "8c5341e9b1185563",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.GreenlandAurora_ZH-CN4310467098",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.GreenlandAurora_JA-JP2581286981",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "fetchedAt": "2026-12-26T15:03:53.249Z",
-      "title": "巨大な氷山が生まれる場所",
-      "description": "イルリサット上空に広がるオーロラ、グリーンランド",
-      "copyright": "© nevereverro/Getty Images",
+      "id": "OHR.GwaliorTemple_JA-JP2910081555",
+      "publishedAt": "2026-12-27T15:00:00.000Z",
+      "fetchedAt": "2026-12-27T15:03:52.835Z",
+      "title": "砂岩に刻まれた芸術",
+      "description": "サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド",
+      "copyright": "© ImagesofIndia/Shutterstock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%82%a4%e3%83%ab%e3%83%aa%e3%82%b5%e3%83%83%e3%83%88&form=hpcapt&filters=HpDate:%2220261226_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%82%b0%e3%83%af%e3%83%bc%e3%83%aa%e3%83%a4%e3%83%ab%e5%9f%8e+%e3%83%9e%e3%83%87%e3%82%a3%e3%83%a4%e3%83%bb%e3%83%97%e3%83%a9%e3%83%87%e3%83%bc%e3%82%b7%e3%83%a5%e5%b7%9e&form=hpcapt&filters=HpDate:%2220261227_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
