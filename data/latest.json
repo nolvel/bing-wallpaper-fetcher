@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "4e301e54ee281982",
+  "version": "b893b35f9e78d939",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.GwaliorTemple_ZH-CN4486212672",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.GreenlandAurora_EN-US2568210084",
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "fetchedAt": "2026-12-27T08:03:51.007Z",
-      "title": "Where icebergs are born",
-      "description": "Aurora borealis over Ilulissat, Greenland",
-      "copyright": "© nevereverro/Getty Images",
+      "id": "OHR.GwaliorTemple_EN-US3688152393",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "fetchedAt": "2026-12-28T08:03:50.623Z",
+      "title": "Carved in sandstone",
+      "description": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India",
+      "copyright": "© ImagesofIndia/Shutterstock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate:%2220261227_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate:%2220261228_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
