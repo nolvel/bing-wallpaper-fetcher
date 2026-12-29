@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "4d6651a9250de71f",
+  "version": "3f353c83fe6b417e",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.BoholHills_ZH-CN4967737103",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.GwaliorTemple_EN-US3688152393",
-      "publishedAt": "2026-12-28T08:00:00.000Z",
-      "fetchedAt": "2026-12-28T08:03:50.623Z",
-      "title": "Carved in sandstone",
-      "description": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India",
-      "copyright": "© ImagesofIndia/Shutterstock",
+      "id": "OHR.BoholHills_EN-US7945485029",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "fetchedAt": "2026-12-29T08:30:32.250Z",
+      "title": "A taste of the Chocolate Hills",
+      "description": "Chocolate Hills in Bohol, Philippines",
+      "copyright": "© Maciej Rutkowski/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate:%2220261228_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate:%2220261229_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
