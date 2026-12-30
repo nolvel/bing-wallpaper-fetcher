@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "7de7d2c6837fe98b",
+  "version": "27d7ef964929811c",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.CastleCalascio_ZH-CN6979266451",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.BoholHills_EN-US7945485029",
-      "publishedAt": "2026-12-29T08:00:00.000Z",
-      "fetchedAt": "2026-12-29T08:30:32.250Z",
-      "title": "A taste of the Chocolate Hills",
-      "description": "Chocolate Hills in Bohol, Philippines",
-      "copyright": "© Maciej Rutkowski/Getty Images",
+      "id": "OHR.CastleCalascio_EN-US8069987053",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "fetchedAt": "2026-12-30T08:04:06.702Z",
+      "title": "A fortress in the sky",
+      "description": "Rocca Calascio castle, Abruzzo, Italy",
+      "copyright": "© Robert Harding/Adobe Stock",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate:%2220261229_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate:%2220261230_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
