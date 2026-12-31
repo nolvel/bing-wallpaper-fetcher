@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "c0daca59c9d66a2d",
+  "version": "9e8300e9e811a2e3",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.LondonNYE_ZH-CN5407461757",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.CastleCalascio_EN-US8069987053",
-      "publishedAt": "2026-12-30T08:00:00.000Z",
-      "fetchedAt": "2026-12-30T08:04:06.702Z",
-      "title": "A fortress in the sky",
-      "description": "Rocca Calascio castle, Abruzzo, Italy",
-      "copyright": "© Robert Harding/Adobe Stock",
+      "id": "OHR.LondonNYE_EN-US8154555850",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "fetchedAt": "2026-12-31T08:03:52.746Z",
+      "title": "Goodbye 2026!",
+      "description": "Big Ben at midnight on New Year's Eve, London, England",
+      "copyright": "© oversnap/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate:%2220261230_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate:%2220261231_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
