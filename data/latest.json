@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "375eae5ebd71b2b0",
+  "version": "eff1f7771e08f5a3",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.TreeLions_ZH-CN7162636551",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.TreeLions_JA-JP8070279782",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "fetchedAt": "2026-12-31T15:03:52.274Z",
-      "title": "新年はのんびりスタート",
-      "description": "木の上で休むライオンたち、セレンゲティ国立公園、タンザニア",
-      "copyright": "© Photoservice/Getty Images Plus",
+      "id": "OHR.BlancMassif_JA-JP4980002255",
+      "publishedAt": "2027-01-01T15:00:00.000Z",
+      "fetchedAt": "2027-01-01T15:03:46.040Z",
+      "title": "湖面に映るアルプスの峰々",
+      "description": "シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス",
+      "copyright": "© Roberto Moiola/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e5%85%83%e6%97%a5&form=hpcapt&filters=HpDate:%2220261231_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%a2%e3%83%b3%e3%83%96%e3%83%a9%e3%83%b3%e5%b1%b1%e7%be%a4+%e3%83%95%e3%83%a9%e3%83%b3%e3%82%b9&form=hpcapt&filters=HpDate:%2220270101_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
