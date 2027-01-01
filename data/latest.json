@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "296f82989c3d09ee",
+  "version": "375eae5ebd71b2b0",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.TreeLions_ZH-CN7162636551",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.LondonNYE_EN-US8154555850",
-      "publishedAt": "2026-12-31T08:00:00.000Z",
-      "fetchedAt": "2026-12-31T08:03:52.746Z",
-      "title": "Goodbye 2026!",
-      "description": "Big Ben at midnight on New Year's Eve, London, England",
-      "copyright": "© oversnap/Getty Images",
+      "id": "OHR.TreeLions_EN-US3182095366",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "fetchedAt": "2027-01-01T08:04:11.517Z",
+      "title": "New Year naps",
+      "description": "Lions resting in a tree, Serengeti National Park, Tanzania",
+      "copyright": "© Photoservice/Getty Images Plus",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate:%2220261231_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate:%2220270101_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
