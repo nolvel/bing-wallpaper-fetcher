@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1e316705ef3731f2",
+  "version": "f6a1cde31c7fdfe3",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.BlancMassif_ZH-CN6091760978",
@@ -31,17 +31,17 @@
       "market": "en-US"
     },
     "ja-JP": {
-      "id": "OHR.BlancMassif_JA-JP4980002255",
-      "publishedAt": "2027-01-01T15:00:00.000Z",
-      "fetchedAt": "2027-01-01T15:03:46.040Z",
-      "title": "湖面に映るアルプスの峰々",
-      "description": "シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス",
-      "copyright": "© Roberto Moiola/Getty Images",
+      "id": "OHR.GoldenKing_JA-JP7325907580",
+      "publishedAt": "2027-01-02T15:00:00.000Z",
+      "fetchedAt": "2027-01-02T15:03:45.197Z",
+      "title": "長い眠りから姿を現した秘宝",
+      "description": "ツタンカーメンの黄金の棺、大エジプト博物館、ギザ、エジプト",
+      "copyright": "© Mohamed el-Shahed/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=%e3%83%a2%e3%83%b3%e3%83%96%e3%83%a9%e3%83%b3%e5%b1%b1%e7%be%a4+%e3%83%95%e3%83%a9%e3%83%b3%e3%82%b9&form=hpcapt&filters=HpDate:%2220270101_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.GoldenKing_JA-JP7325907580_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.GoldenKing_JA-JP7325907580_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.GoldenKing_JA-JP7325907580_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=%e3%83%84%e3%82%bf%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%a1%e3%83%b3+%e9%bb%84%e9%87%91%e3%81%ae%e6%a3%ba+%e7%99%ba%e8%a6%8b&form=hpcapt&filters=HpDate:%2220270102_1500%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "ja-JP"
     },
     "it-IT": {
