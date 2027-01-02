@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "28c434a58a85492d",
+  "version": "1e316705ef3731f2",
   "wallpapers": {
     "zh-CN": {
       "id": "OHR.BlancMassif_ZH-CN6091760978",
@@ -17,17 +17,17 @@
       "market": "zh-CN"
     },
     "en-US": {
-      "id": "OHR.TreeLions_EN-US3182095366",
-      "publishedAt": "2027-01-01T08:00:00.000Z",
-      "fetchedAt": "2027-01-01T08:04:11.517Z",
-      "title": "New Year naps",
-      "description": "Lions resting in a tree, Serengeti National Park, Tanzania",
-      "copyright": "© Photoservice/Getty Images Plus",
+      "id": "OHR.BlancMassif_EN-US4101528511",
+      "publishedAt": "2027-01-02T08:00:00.000Z",
+      "fetchedAt": "2027-01-02T08:03:51.102Z",
+      "title": "Stand tall and reflect",
+      "description": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France",
+      "copyright": "© Roberto Moiola/Getty Images",
       "source": "Bing",
-      "previewUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_640x360.jpg",
-      "fullHdUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg",
-      "uhdUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg",
-      "linkUrl": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate:%2220270101_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
+      "previewUrl": "https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_640x360.jpg",
+      "fullHdUrl": "https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_1920x1080.jpg",
+      "uhdUrl": "https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg",
+      "linkUrl": "https://www.bing.com/search?q=mont+blanc+massif+france&form=hpcapt&filters=HpDate:%2220270102_0800%22+mgzv3configlist:%22BingQA_Encyclopedia_Layout%22",
       "market": "en-US"
     },
     "ja-JP": {
